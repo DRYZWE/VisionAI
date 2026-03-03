@@ -1,0 +1,6 @@
+{
+  "totalTickets": 10,
+  "emTratamento": 4,
+  "aguardando": 6,
+  "maiorTempo": { "ticketId": "T789", "tempoMin": 120 }
+}

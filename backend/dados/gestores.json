@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "name": "Daniel Admin",
+    "role": "admin",
+    "filas_permitidas": ["todas"]
+  },
+  {
+    "id": 2,
+    "name": "Tiago Barroso",
+    "filas_permitidas": ["Aguardando Atendimento", "Reincidência - Aguard. Atendimento", "WhatsApp - Retorno Cliente","Reiteração Cliente", "Circuito Restabelecido" , "Agendamento Vencido" , "ProximoContato Vencido" , "Em 1º Atendimento","Em Posicionamento"]
+  },
+  {
+    "id": 3,
+    "name": "Ana Carolina", 
+    "filas_permitidas": ["SUP_F_FALHA", "SUP_F_GERENCIA" ,"Em Posicionamento"]
+  }
+]
